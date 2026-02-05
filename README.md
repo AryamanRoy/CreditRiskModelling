@@ -1,5 +1,10 @@
 # Credit Risk Modelling
 
+## Project Context
+This project was developed during a project/internship engagement with Techneplus Software Pvt. Ltd. It focuses on building and evaluating machine learning models for credit risk prediction. Only non-proprietary and sanitized components are included in this repository.
+
+---
+
 ## Overview
 This project focuses on building a **credit risk classification model** using real-world LendingClub loan data.  
 The objective is to predict whether a loan will **default** or be **fully repaid**, and to understand how different modelling approaches affect performance.
